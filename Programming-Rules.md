@@ -32,6 +32,38 @@ return redirect()->route('object.index')->with('success', 'Object created succes
 
 # Models
 
+* Always write a comment at the top of the class indicating that model's attributes, like this:
+
+```
+/**
+     * ATTRIBUTES
+     * $this->attributes['id'] - int - contains the object primary key (id)
+     * $this->attributes['name'] - string - contains the object name
+     * $this->attributes['description'] - string - contains the object description
+     * $this->attributes['created_at'] - timestamp - contains the object creation date
+     * $this->attributes['updated_at'] - timestamp - contains the object update date
+     */
+```
+
+* Always add the timestamps attributes to any model you create.
+* If required, add your model's validation logic here, like this:
+
+```
+public static function validate($request)
+    {
+        $request->validate([
+            'name' => 'required|max:255',
+            'description' => 'required',
+        ]);
+    }
+```
+
+* Methods must have a return type, and if the method has parameters, specify the data type.
+* Create a getter for every attribute.
+* Create a setter for every attribute except for: id, created_at and updated_at.
+* If the model is related with other models through a one-to-many or many-to-many relationship, implement `belongsTo` and `hasMany` functions to access the other models.
+* Don't use the hasFactory Laravel library unless necessary.
+
 # Views
 
 # Routes
