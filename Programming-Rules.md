@@ -66,15 +66,31 @@ public static function validate($request)
 
 # Views
 
+## General
+
+* Always use blade as the templating engine for the views. Never use plain html.
+* Do not open and close PHP tags in the views.
+* Always access to the attributes of an object through getters. e.g. `$product->getId()`.
+
+## Extends
+
+* Every view from the folder views except those on admin and layouts folders, extends from `layouts.app`.
+
+## Styles
+
+* CSS styles for the admin are placed in `admin.css`.
+* CSS styles for the app are placed in `app.css`.
+
 # Routes
 
+* Every route is associated with a method of a controller.
 * All routes must be written in this specific format:
 
 ```
 Route::get('/', 'App\Http\Controllers\YourController@method')->name('yourClass.method');
 ```
 
-Being method index, create, store, delete, or others.
+_Being method index, create, store, delete, or others._
 
 * The personalized url should have a slash at the beginning, followed by a plural of the class' name. For example, '/products':
 
