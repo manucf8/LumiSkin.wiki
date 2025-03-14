@@ -13,6 +13,22 @@ All developers should work on their assigned branch, and when all functionalitie
 
 # Controllers
 
+* All methods must specify the return type.  
+* Don't specify the return type as a path (e.g. lluminate\Http\RedirectResponse), instead, import `use Illuminate\Http\RedirectResponse;` to write a shorter return type.
+* All parameters in a method must have a data type.
+* No method name should include the name of the class in their name. (e.g., don't use createObject(), just use create(). )
+* Always use the getters and setters specified in the model to interact with an object's attribute.
+* All imports must be at the top
+* Do not echo in a method.
+* To delete an object, use the destroy method like this: `Object::destroy($id);`
+* Always use a $viewData array to send content to a view.
+* Before saving a new object, always use their correspondent validate method, implemented in its Model.
+* If needed, return a success or error message with the return statement in the view, such as:
+
+```
+return redirect()->route('object.index')->with('success', 'Object created successfully!');
+```
+
 # Models
 
 # Views
