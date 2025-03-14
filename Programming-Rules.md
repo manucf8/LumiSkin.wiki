@@ -67,3 +67,27 @@ public static function validate($request)
 # Views
 
 # Routes
+
+* All routes must be written in this specific format:
+
+```
+Route::get('/', 'App\Http\Controllers\YourController@method')->name('yourClass.method');
+```
+
+Being method index, create, store, delete, or others.
+
+* The personalized url should have a slash at the beginning, followed by a plural of the class' name. For example, '/products':
+
+```
+Route::get('/products', 'App\Http\Controllers\ProductController@index')->name("product.index"); 
+```
+
+* If there are multiple routes associated with a controller, group them like so:
+
+```
+Route::controller(App\Http\Controllers\ObjectController::class)->group(function (): void {
+    Route::get('/objects', 'index')->name('object.index');
+    Route::get('/objects/create', 'create')->name('object.create');
+    Route::post('/objects/store', 'store')->name('object.store');
+});
+```
