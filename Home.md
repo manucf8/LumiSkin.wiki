@@ -16,8 +16,8 @@ The team is conformed by:
 - Juan Jose Restrepo Hernandez
 
 # Browse the Wiki
-Architecture
-
-Styles guide
-
-Programming Rules
+- [Delivery](https://github.com/manucf8/LumiSkin/wiki/Delivery)
+- [Styles Guide](https://github.com/manucf8/LumiSkin/wiki/Styles-Guide)
+- [Programming Rules](https://github.com/manucf8/LumiSkin/wiki/Programming-Rules)
+- [Extra Functionalities](https://github.com/manucf8/LumiSkin/wiki/Extra-Functionalities)
+- [Screenshots](https://github.com/manucf8/LumiSkin/wiki/Screenshots)
