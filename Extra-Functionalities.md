@@ -1,3 +1,4 @@
+These are the additional functionalities our app will have:
 
 1. **Generate PDF Sales Invoice**
 The platform will allow users to download a PDF invoice for each purchase they make. The invoice will include details such as the customer's name, purchased products, unit prices, total amount paid, and transaction date, providing a clear and organized receipt for reference or tracking purposes.  
