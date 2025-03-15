@@ -10,7 +10,7 @@ This store was developed for the course Tópicos Especiales en Ingeniería de So
 
 The team is conformed by:
 
-- Manuela Castaño Franco
+- Manuela Castaño Franco - the Architect
 - Juan Pablo Zuluaga Pelaez
 - Sara Valentina Cortes Manrique
 - Juan Jose Restrepo Hernandez
