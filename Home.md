@@ -15,6 +15,20 @@ The team is conformed by:
 - Sara Valentina Cortes Manrique
 - Juan Jose Restrepo Hernandez
 
+# Funcionalities
+
+1. **Generate PDF Sales Invoice**  
+The platform will allow users to download a PDF invoice for each purchase. The invoice will include details such as the customer's name, purchased products, unit prices, total amount paid, and transaction date, providing a clear and organized receipt for reference or tracking purposes.  
+
+2. **Search Products by Category**  
+Users can search for products by general categories like makeup or skincare, or explore specific subcategories such as blush, eyeshadow, or facial soap. This flexible search system enhances the user experience by enabling quick and personalized navigation based on their preferences.  
+
+3. **View Top 3 Best-Selling Products**  
+A dynamic ranking will display the three best-selling products on the platform. This list will automatically update based on completed sales, helping to highlight the most popular items and allowing users to easily identify the most in-demand products.  
+
+4. **View the 3 Newest Products**  
+The page will showcase the three newest products using the "created_at" attribute to sort and display recent additions. This feature helps users quickly discover the latest items, keeping them informed about new arrivals in makeup and skincare.
+
 # Browse the Wiki
 - [Delivery](https://github.com/manucf8/LumiSkin/wiki/Delivery)
 - [Styles Guide](https://github.com/manucf8/LumiSkin/wiki/Styles-Guide)
