@@ -110,7 +110,7 @@ Route::controller(App\Http\Controllers\ObjectController::class)->group(function 
 
 # Migrations
 
-* All tables in the class diagram, including the intermediate ones that represent many-to-many relationships, must have its own migration inside the migrations folder.
+* All tables in the class diagram, including the intermediate ones that represent many-to-many relationships, must have their own migration inside the migrations folder.
 * All migrations must have an up and down method, like this:
 
 ```
