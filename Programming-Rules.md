@@ -111,6 +111,13 @@ Route::controller(App\Http\Controllers\ObjectController::class)->group(function 
 # Migrations
 
 * All tables in the class diagram, including the intermediate ones that represent many-to-many relationships, must have their own migration inside the migrations folder.
+
+* All tables must be in the plural form of the corresponding class in the Class diagram. (e.g. create "categories", NOT "category")
+
+* All migrations must be created first from the terminal, using this command, and defining a descriptive name, like so:
+
+`php artisan make:migration create_products_table`
+
 * All migrations must have an up and down method, like this:
 
 ```
