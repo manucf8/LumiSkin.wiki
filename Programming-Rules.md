@@ -107,3 +107,26 @@ Route::controller(App\Http\Controllers\ObjectController::class)->group(function 
     Route::post('/objects/store', 'store')->name('object.store');
 });
 ```
+
+# Migrations
+
+* All tables in the class diagram, including the intermediate ones that represent many-to-many relationships, must have its own migration inside the migrations folder.
+* All migrations must have an up and down method, like this:
+
+```
+public function up(): void
+    {
+        Schema::create('yourTable', function (Blueprint $table): void {
+            $table->id();
+            $table->string('attribute');
+            $table->timestamps();
+        });
+    }
+
+public function down(): void
+    {
+        Schema::dropIfExists('yourTable');
+    }
+```
+
+* Both methods must have the return type.
