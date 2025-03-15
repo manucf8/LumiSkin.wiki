@@ -17,7 +17,7 @@ The team is conformed by:
 
 # Funcionalities
 
-1. **Generate PDF Sales Invoice**  
+1. *Generate PDF Sales Invoice*  
 The platform will allow users to download a PDF invoice for each purchase. The invoice will include details such as the customer's name, purchased products, unit prices, total amount paid, and transaction date, providing a clear and organized receipt for reference or tracking purposes.  
 
 2. **Search Products by Category**  
