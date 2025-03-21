@@ -12,3 +12,8 @@ These are the additional functionalities our app will have:
 
 # Implementation
 1. 
+2.
+3.
+4. This functionality is available at `http://127.0.0.1:8000/products/newest`. The code that was written to achieve this functionality is found in:
+- ProductController.php : the method is called public function newest()
+- Views: The graphical interface is designed inside `product/newest.blade.php`
