@@ -13,3 +13,5 @@ The key actors in this project include the development team, made up of four mem
 ![TiendaDeMaquillaje (1)](https://github.com/user-attachments/assets/41dfac44-610f-4c98-ba87-13e3c378a534)
 
 # Architecture Diagram
+
+![Arquitectura LumiSkin](https://github.com/user-attachments/assets/b4f58d6b-ad90-45ff-a467-31a4aad1d60f)
