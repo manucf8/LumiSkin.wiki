@@ -3,7 +3,7 @@ By default, Laravel Pint already follows the [PSR-12](https://www.php-fig.org/ps
 
 # How to run Laravel Pint
 
-Before creating a commit, always run this command in the terminal:
+Before creating a commit, always run this command in the terminal, in the project directory:
 
 ```
 ./vendor/bin/pint
