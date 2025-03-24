@@ -1,9 +1,9 @@
 # Description
-These are the additional functionalities our app will have:
+These are the additional functionalities our app has:
 
 1. **Download Order as PDF**: After completing a purchase, users will have the option to download a PDF summary of their order. This document includes essential details such as the customer name, order date, delivery date, list of purchased products, quantities, prices, and the total amount. The feature uses a pre-designed Blade view and the DomPDF package to generate a well-formatted file. This functionality allows users to easily keep a digital or printed record of their skincare or makeup purchases for future reference.
 
-2. **Search Products by Category**: Users can search for products by general categories like makeup or skincare, or explore specific subcategories such as blush, eyeshadow, or facial soap. This flexible search system improves the user experience allowing a quick and personalized navigation based on their preferences.  
+2. **Search Products by Category**: Users can search for products by general categories like makeup or skincare, or explore specific subcategories such as blush, eyeshadow, or moisturizer. This flexible search system improves the user experience allowing a quick and personalized navigation based on their preferences.  
 
 3. **View Top 4 Best-Selling Products**: A dynamic ranking will display the top four best-selling products on the platform. This list will automatically update based on completed sales, helping to highlight the most popular items and allowing users to easily identify the most trending products.  
 
@@ -13,9 +13,58 @@ These are the additional functionalities our app will have:
 
 
 # Implementation
-1. 
-2.
-3.
+### 1. **Download Order as PDF**
+
+
+### 2. **Search Products by Category** 
+
+- **Controller:** `app/Http/Controllers/ProductController.php`
+
+🔎 **Line 41** - Method `searchByCategory()`
+  ```php
+  public function searchByCategory(Request $request): RedirectResponse|View
+  ```
+
+- **Views:** `resources/views/product/index.blade.php`
+ 
+🔎 **Line 19** 
+  ```php
+<form action="{{ route('product.searchByCategory') }}" method="GET">
+  ```
+- **Routes:** `routes/web.php`
+
+🔎 **Line 13** 
+  ```php
+  Route::get('/products/searchByCategory', 'searchByCategory')->name('product.searchByCategory');
+  ```
+    
+### 3. **View Top 4 Best-Selling Products**
+
+
+### 4. **View the 3 Newest Products**
+
+- **Controller:** `app/Http/Controllers/ProductController.php`
+
+🔎 **Line 31** - Method `newest()`
+  ```php
+  public function newest(): View
+  ```
+- **Views:** `resources/views/home/index.blade.php`
+ 
+🔎 **Line 34** 
+  ```php
+<a href="{{ route('product.newest') }}" class="btn btn-outline-dark">{{ __('home.explore') }}</a>
+  ```
+The entire view for this functionality is in `resources/views/product/newest.blade.php`
+
+
+- **Routes:** `routes/web.php`
+
+🔎 **Line 12** 
+  ```php
+  Route::get('/products/newest', 'newest')->name('product.newest');
+  ```
+
 ### 5. **Generate Skincare Routine:**
 
 Generates a detailed skincare routine based on the user's answers and recommended products, using the OpenAI API.
@@ -47,9 +96,7 @@ Generates a detailed skincare routine based on the user's answers and recommende
 - **Views:** `resources/views/skincare_test/recommendation.blade.php`
   - 🔎 **Line 24** 
   ```php
-  <a href="{{ route('skincare_test.routine', ['test' => $viewData['test']->id]) }}" class="btn btn-primary">
-     Generate Skincare Routine
-  </a>
+  <a href="{{ route('skincare_test.routine', ['test' => $viewData['test']->id]) }}" class="btn btn-primary"></a>
   ```
 
 - **Routes:** `routes/web.php`
