@@ -16,26 +16,41 @@ These are the additional functionalities our app will have:
 1. 
 2.
 3.
-### 5. **Generar Rutina de Skincare Personalizada:**
+### 5. **Generate Skincare Routine:**
 
 Generates a detailed skincare routine based on the user's answers and recommended products, using the OpenAI API.
 
 - **Interface:** `app/Contracts/RecommendationServiceInterface.php`  
-  🔎 *Line 9* - Method `getRoutine()`
-```php
-public function getRoutine(string $prompt): string;
-
-- **Service:** `app/Services/OpenAIRecommendationService.php`
-  - **Line 58**
+  🔎 **Line 9** - Method `getRoutine()`
   ```php
-  public function getRoutine(string $prompt): string
+  public function getRoutine(string $prompt): mixed;
+  ```
+
+- **Service:** `app/services/ChatGPTService.php`
+  - 🔎 **Line 46** - Method `getRoutine()`
+  ```php
+  public function getRoutine(string $prompt): mixed
   {
       // Implementation of the method using OpenAI API
   }
+  ```
+
 - **Controller:** `app/Http/Controllers/SkincareTestController.php`
-  - **Line 66**
+  - 🔎 **Line 52** - Method `generateRoutine()`
   ```php
   public function generateRoutine(SkincareTest $test): View
   {
       // Method that builds the prompt and calls the service to generate the routine
   }
+  ```
+
+- **Views:** `resources/views/skincare_test/recommendation.blade.php`
+  - 🔎 **Line 24** 
+  ```php
+  <a href="{{ route('skincare_test.routine', ['test' => $viewData['test']->id]) }}" class="btn btn-primary">
+     Generate Skincare Routine
+  </a>
+  ```
+
+- **Routes:** `routes/web.php`
+  - 🔎 **Line 62** 
