@@ -9,7 +9,7 @@ These are the additional functionalities our app will have:
 
 4. **View the 3 Newest Products**: The page will showcase the three newest products using the "created_at" attribute to sort and display recent additions to the plataform. This feature helps users quickly discover the latest items, keeping them updated about new arrivals in makeup and skincare.
 
-
+5. **Download Order as PDF**: After completing a purchase, users will have the option to download a PDF summary of their order. This document includes essential details such as the customer name, order date, delivery date, list of purchased products, quantities, prices, and the total amount. The feature uses a pre-designed Blade view and the DomPDF package to generate a well-formatted file. This functionality allows users to easily keep a digital or printed record of their skincare or makeup purchases for future reference.
 # Implementation
 1. 
 2.
