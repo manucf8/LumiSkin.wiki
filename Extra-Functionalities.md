@@ -9,6 +9,8 @@ These are the additional functionalities our app will have:
 
 4. **View the 3 Newest Products**: The page will showcase the three newest products using the "created_at" attribute to sort and display recent additions to the plataform. This feature helps users quickly discover the latest items, keeping them updated about new arrivals in makeup and skincare.
 
+5. **Generate Skincare Routine**: The platform will generate a personalized skincare routine based on the user’s responses to a skincare test and the recommended products. This feature uses artificial intelligence to analyze user preferences, skin type, and product recommendations to create a detailed step-by-step skincare routine including cleansing, moisturizing, sun protection, and other essential steps. Users will receive tailored guidance to improve their skincare regimen effectively.
+
 
 # Implementation
 1. 
