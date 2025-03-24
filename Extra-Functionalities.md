@@ -54,3 +54,6 @@ Generates a detailed skincare routine based on the user's answers and recommende
 
 - **Routes:** `routes/web.php`
   - 🔎 **Line 62** 
+  ```php
+  Route::get('/skincare-test/{test}/routine', 'generateRoutine')->name('skincare_test.routine');
+  ```
