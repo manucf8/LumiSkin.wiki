@@ -24,7 +24,7 @@ All developers should work on their assigned branch, and when all functionalitie
 * Always use a $viewData array to send content to a view.
 * Before saving a new object, always use their correspondent validate method, implemented in its Model.
 * To look for an object with a specific id, always use the findOrFail call, like this: `Object::findOrFail($id);`
-* If needed, return a success or error message only with the return statement in the view, such as:
+* If needed, return a success or error message only with the return statement in the view, for example:
 
 ```
 return redirect()->route('object.index')->with('success', 'Object created successfully!');
@@ -137,3 +137,7 @@ public function down(): void
 ```
 
 * Both methods must have the return type.
+
+# Lang
+
+All texts in the project must be in the `lang` folder, and imported when necessary in the controllers and views.
