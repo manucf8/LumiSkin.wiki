@@ -14,4 +14,5 @@ The key actors in this project include the development team, made up of four mem
 
 # Architecture Diagram
 
-![Arquitectura LumiSkin](https://github.com/user-attachments/assets/b4f58d6b-ad90-45ff-a467-31a4aad1d60f)
+![Arquitectura LumiSkin (2)](https://github.com/user-attachments/assets/9b04b047-fc61-413e-8671-6fd70d6bdb36)
+
