@@ -14,7 +14,22 @@ These are the additional functionalities our app has:
 
 # Implementation
 ### 1. **Download Order as PDF**
+- **Controller:** `app/Http/Controllers/OrderController.php`
 
+🔎 **Line 73** - Method `downloadPdf()`
+  ```php
+  public function downloadPdf(int $id): Response
+  ```
+
+- **Views:** `resources/views/order/pdf.blade.php`
+Creates outline in pdf - The entire view for this functionality is in `resources/views/order/pdf.blade.php`
+
+- **Routes:** `routes/web.php`
+
+🔎 **Line 30** 
+  ```php
+  Route::get('/orders/{id}/pdf', 'downloadPdf')->name('order.pdf');
+  ```
 
 ### 2. **Search Products by Category** 
 
@@ -40,6 +55,26 @@ These are the additional functionalities our app has:
     
 ### 3. **View Top 4 Best-Selling Products**
 
+- **Controller:** `app/Http/Controllers/HomeController.php`
+
+🔎 **Line 12** - `$topProducts = Product::bestSellers();`
+  ```php
+  public function index(): View
+  ```
+
+- **Views:** `resources/views/home/index.blade.php`
+
+🔎 **Line 51** 
+  ```php
+@foreach ($viewData["topProducts"] as $product)
+  ```
+
+- **Routes:** `routes/web.php`
+
+🔎 **Line 7** 
+  ```php
+Route::get('/', 'index')->name('home.index');
+  ```
 
 ### 4. **View the 3 Newest Products**
 
@@ -49,6 +84,7 @@ These are the additional functionalities our app has:
   ```php
   public function newest(): View
   ```
+
 - **Views:** `resources/views/home/index.blade.php`
  
 🔎 **Line 34** 
