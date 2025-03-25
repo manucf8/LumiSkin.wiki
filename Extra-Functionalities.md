@@ -16,7 +16,7 @@ These are the additional functionalities our app has:
 ### 1. **Download Order as PDF**
 - **Controller:** `app/Http/Controllers/OrderController.php`
 
-🔎 **Line 73** - Method `downloadPdf()`
+🔎 **Line 76** - Method `downloadPdf()`
   ```php
   public function downloadPdf(int $id): Response
   ```
@@ -26,7 +26,7 @@ Creates outline in pdf - The entire view for this functionality is in `resources
 
 - **Routes:** `routes/web.php`
 
-🔎 **Line 30** 
+🔎 **Line 38** 
   ```php
   Route::get('/orders/{id}/pdf', 'downloadPdf')->name('order.pdf');
   ```
@@ -35,20 +35,20 @@ Creates outline in pdf - The entire view for this functionality is in `resources
 
 - **Controller:** `app/Http/Controllers/ProductController.php`
 
-🔎 **Line 41** - Method `searchByCategory()`
+🔎 **Line 47** - Method `searchByCategory()`
   ```php
   public function searchByCategory(Request $request): RedirectResponse|View
   ```
 
 - **Views:** `resources/views/product/index.blade.php`
  
-🔎 **Line 19** 
+🔎 **Line 21** 
   ```php
 <form action="{{ route('product.searchByCategory') }}" method="GET">
   ```
 - **Routes:** `routes/web.php`
 
-🔎 **Line 13** 
+🔎 **Line 21** 
   ```php
   Route::get('/products/searchByCategory', 'searchByCategory')->name('product.searchByCategory');
   ```
@@ -57,21 +57,21 @@ Creates outline in pdf - The entire view for this functionality is in `resources
 
 - **Controller:** `app/Http/Controllers/HomeController.php`
 
-🔎 **Line 12** - `$topProducts = Product::bestSellers();`
+🔎 **Line 17** - `$topProducts = Product::bestSellers();`
   ```php
   public function index(): View
   ```
 
 - **Views:** `resources/views/home/index.blade.php`
 
-🔎 **Line 51** 
+🔎 **Line 53** 
   ```php
 @foreach ($viewData["topProducts"] as $product)
   ```
 
 - **Routes:** `routes/web.php`
 
-🔎 **Line 7** 
+🔎 **Line 15** 
   ```php
 Route::get('/', 'index')->name('home.index');
   ```
@@ -80,14 +80,14 @@ Route::get('/', 'index')->name('home.index');
 
 - **Controller:** `app/Http/Controllers/ProductController.php`
 
-🔎 **Line 31** - Method `newest()`
+🔎 **Line 37** - Method `newest()`
   ```php
   public function newest(): View
   ```
 
 - **Views:** `resources/views/home/index.blade.php`
  
-🔎 **Line 34** 
+🔎 **Line 36** 
   ```php
 <a href="{{ route('product.newest') }}" class="btn btn-outline-dark">{{ __('home.explore') }}</a>
   ```
@@ -96,7 +96,7 @@ The entire view for this functionality is in `resources/views/product/newest.bla
 
 - **Routes:** `routes/web.php`
 
-🔎 **Line 12** 
+🔎 **Line 20** 
   ```php
   Route::get('/products/newest', 'newest')->name('product.newest');
   ```
@@ -106,13 +106,13 @@ The entire view for this functionality is in `resources/views/product/newest.bla
 Generates a detailed skincare routine based on the user's answers and recommended products, using the OpenAI API.
 
 - **Interface:** `app/Contracts/RecommendationServiceInterface.php`  
-  🔎 **Line 9** - Method `getRoutine()`
+  🔎 **Line 14** - Method `getRoutine()`
   ```php
   public function getRoutine(string $prompt): mixed;
   ```
 
 - **Service:** `app/services/ChatGPTService.php`
-  - 🔎 **Line 46** - Method `getRoutine()`
+  - 🔎 **Line 43** - Method `getRoutine()`
   ```php
   public function getRoutine(string $prompt): mixed
   {
@@ -121,7 +121,7 @@ Generates a detailed skincare routine based on the user's answers and recommende
   ```
 
 - **Controller:** `app/Http/Controllers/SkincareTestController.php`
-  - 🔎 **Line 52** - Method `generateRoutine()`
+  - 🔎 **Line 57** - Method `generateRoutine()`
   ```php
   public function generateRoutine(SkincareTest $test): View
   {
@@ -130,13 +130,13 @@ Generates a detailed skincare routine based on the user's answers and recommende
   ```
 
 - **Views:** `resources/views/skincare_test/recommendation.blade.php`
-  - 🔎 **Line 24** 
+  - 🔎 **Line 33** 
   ```php
-  <a href="{{ route('skincare_test.routine', ['test' => $viewData['test']->id]) }}" class="btn btn-primary"></a>
+  <a href="{{ route('skincareTest.routine', ['test' => $viewData['test']->id]) }}" class="btn btn-primary"></a>
   ```
 
 - **Routes:** `routes/web.php`
-  - 🔎 **Line 62** 
+  - 🔎 **Line 72** 
   ```php
   Route::get('/skincare-test/{test}/routine', 'generateRoutine')->name('skincare_test.routine');
   ```
