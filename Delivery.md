@@ -10,7 +10,7 @@ The key actors in this project include the development team, made up of four mem
 
 # Class Diagram
 
-![TiendaDeMaquillaje (1)](https://github.com/user-attachments/assets/41dfac44-610f-4c98-ba87-13e3c378a534)
+![TiendaDeMaquillaje](https://github.com/user-attachments/assets/2cf59ac3-52af-424c-aa98-f2eb25d2602f)
 
 # Architecture Diagram
 
