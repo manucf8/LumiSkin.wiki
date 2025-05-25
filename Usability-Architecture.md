@@ -1,4 +1,5 @@
 # Key Usability Criteria
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/manucf8/LumiSkin)
 
 ## 1. Visual Consistency
 All views must maintain the same visual structure (colors, fonts, backgrounds, etc.).
