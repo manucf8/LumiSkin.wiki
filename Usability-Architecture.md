@@ -6,7 +6,9 @@
 ### Implementation Evidence:
 - Main Application Layout: Views inherit from layouts/app.blade.php. See [Main Application Layout](https://deepwiki.com/manucf8/LumiSkin/4.1-main-application-layout) 
 
-- Frontend Styling: Color scheme applied globally (e.g., #86c5da for navbars, #f8f9fa for backgrounds). See [Frontend Styling](https://deepwiki.com/manucf8/LumiSkin/7.3-frontend-styling#color-scheme-and-design-system).
+- Admin Layout: Administrative pages use a dedicated layout (admin-layout.blade.php) with a sidebar navigation system, ensuring a cohesive structure for all admin views. [Admin Layout ](https://deepwiki.com/manucf8/LumiSkin/4.4-admin-interface#admin-layout-and-navigation-structure) 
+
+- Frontend Styling: Color scheme applied globally (e.g., #86c5da for navbars, #f8f9fa for backgrounds). See [Color Scheme and Design System](https://deepwiki.com/manucf8/LumiSkin/7.3-frontend-styling#color-scheme-and-design-system).
 
 ## 2. Form Design & Validation
 
