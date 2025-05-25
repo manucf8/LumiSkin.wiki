@@ -1,7 +1,7 @@
 # Key Usability Criteria
 
 ## 1. Visual Consistency
-- Requirement: All views must maintain the same visual structure (colors, fonts, backgrounds, etc.).
+All views must maintain the same visual structure (colors, fonts, backgrounds, etc.).
 
 ### Implementation Evidence:
 - Main Application Layout: Views inherit from layouts/app.blade.php. See [Main Application Layout](https://deepwiki.com/manucf8/LumiSkin/4.1-main-application-layout) 
