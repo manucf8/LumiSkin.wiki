@@ -9,10 +9,7 @@ LumiSkin is an online store platform designed to offer an intuitive and seamless
 The key actors in this project include the development team, made up of four members responsible for backend, frontend, and database management, as well as the end users who will interact with the platform. The main beneficiaries of LumiSkin are beauty enthusiasts seeking a fun shopping experience. By implementing clean code practices and scalable design, the project aims to provide long-term maintainability while delivering an engaging and user-friendly platform.
 
 # Class Diagram
-
-![TiendaDeMaquillaje (1)](https://github.com/user-attachments/assets/b71721dd-4960-49b1-8cd1-fa23b728e019)
+![Class Diagram](https://github.com/user-attachments/assets/c8c1e212-05b1-4d48-9771-48b235759a06)
 
 # Architecture Diagram
-
-![Arquitectura LumiSkin (2)](https://github.com/user-attachments/assets/9b04b047-fc61-413e-8671-6fd70d6bdb36)
-
+![Architecture Diagram (3)](https://github.com/user-attachments/assets/b7bc55e6-e13f-44f3-89a6-ffdc60e92da1)
